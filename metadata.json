@@ -1,0 +1,6 @@
+{
+  "name": "LuaUnpack Studio",
+  "description": "Multi-stage WeAreDevs and Prometheus Lua deobfuscator with AST analysis, string decoding, constant folding, and a safe Lua sandbox tracer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
